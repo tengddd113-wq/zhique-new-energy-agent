@@ -1,0 +1,17 @@
+{
+  "name": "zhique-new-energy-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "智驱新能：面向新能源汽车技术专业的 AI 教学与实训闭环 Agent 系统",
+  "keywords": ["new-energy-vehicle", "vocational-education", "multi-agent", "teaching-assistant", "fault-diagnosis"],
+  "scripts": {
+    "dev": "concurrently \"npm:dev -w @zhique/api\" \"npm:dev -w @zhique/web\"",
+    "build": "npm run build -w @zhique/core && npm run build -w @zhique/api && npm run build -w @zhique/web",
+    "start": "npm run start -w @zhique/api",
+    "test": "npm run test -w @zhique/core",
+    "lint": "npm run lint -ws --if-present"
+  },
+  "workspaces": ["apps/*", "packages/*"],
+  "engines": { "node": ">=20" },
+  "devDependencies": { "concurrently": "^9.2.1", "typescript": "^5.9.3" }
+}

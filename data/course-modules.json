@@ -1,0 +1,5 @@
+[
+  { "id": "vehicle-diagnosis", "name": "整车故障诊断", "course": "新能源汽车整车控制与故障诊断", "exampleTask": "车辆无法 Ready：高压互锁回路异常排查" },
+  { "id": "battery-bms", "name": "动力电池及管理系统", "course": "新能源汽车动力电池及管理系统检修", "exampleTask": "动力电池单体压差过大诊断" },
+  { "id": "charging-system", "name": "充电系统与车载电源", "course": "新能源汽车充电系统检修", "exampleTask": "交流充电无法启动诊断" }
+]
